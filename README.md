@@ -4,6 +4,6 @@ Public pages for [The Camino Within](https://raymoore64-dot.github.io/caminowith
 
 - Support: [index.html](index.html)
 - Privacy policy: [privacy.html](privacy.html)
-- Support email: DialInnStudio26@protonmail.com
+- Support email: studiolinicro@protonmail.com
 
 These pages are independent. The app is not affiliated with the Cathedral of Santiago de Compostela or any official Camino body.
